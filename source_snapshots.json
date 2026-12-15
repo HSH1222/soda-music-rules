@@ -140,27 +140,27 @@
       "company": "Warner Music Group",
       "section": "artists",
       "url": "https://www.wmg.com/recording-artists",
-      "content_sha256": "1fd6680d44717d337e07b0ec3511e19f0833c6a79a565481d0ba3f99df0c6153",
+      "content_sha256": "f3eeeb092015fbc21bb4277a0f34eee5d031b7056a8ecd5f53430a315345a457",
       "items": [
-        "Alex Warren",
+        "Angelique Kidjo",
+        "Ashe",
         "Bruno Mars",
         "Burna Boy",
+        "Cardi B",
         "Charli xcx",
-        "David Guetta",
+        "David Bowie",
         "Don Toliver",
+        "Fall Out Boy",
         "Madonna",
-        "Miley Cyrus",
-        "PinkPantheress",
-        "Ravyn Lanae",
         "Sombr",
-        "Teddy Swims"
+        "Zach Bryan"
       ]
     },
     "wmg-labels": {
       "company": "Warner Music Group",
       "section": "labels",
       "url": "https://www.wmg.com/recording-artists",
-      "content_sha256": "1fd6680d44717d337e07b0ec3511e19f0833c6a79a565481d0ba3f99df0c6153",
+      "content_sha256": "f3eeeb092015fbc21bb4277a0f34eee5d031b7056a8ecd5f53430a315345a457",
       "items": [
         "10K Projects",
         "300",

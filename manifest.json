@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "database_version": "2026.09.19.1",
-  "updated_at": "2026-09-19",
+  "database_version": "2026.12.15.1",
+  "updated_at": "2026-12-15",
   "rules": {
     "path": "major_label_blocklist.json",
-    "sha256": "f53ff0494e06860882d2d347d64edd72b592271ca8076355f690f74e6d5f2861",
-    "size": 7634
+    "sha256": "74a3cad865109fb4f7b6b3c2f841a634d021e5698c7c9fabf924188c9aae2495",
+    "size": 7807
   }
 }

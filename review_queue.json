@@ -45,6 +45,60 @@
       "reason": "official_source_removed",
       "detected_at": "2026-09-19",
       "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "Alex Warren",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "David Guetta",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "Miley Cyrus",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "PinkPantheress",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "Ravyn Lanae",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "source_id": "wmg-recording-artists",
+      "company": "Warner Music Group",
+      "section": "artists",
+      "value": "Teddy Swims",
+      "reason": "official_source_removed",
+      "detected_at": "2026-12-15",
+      "status": "pending"
     }
   ]
 }
